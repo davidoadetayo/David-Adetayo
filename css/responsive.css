@@ -1,0 +1,200 @@
+
+@media (max-width: 1024px) {
+  :root {
+    --section-padding: 6rem 6%;
+  }
+
+  .hero {
+    padding-left: 6%;
+    padding-right: 6%;
+  }
+
+  .about-content {
+    gap: 3rem;
+  }
+
+  .capability-card {
+    padding: 1.8rem;
+  }
+}
+
+@media (max-width: 768px) {
+  :root {
+    --section-padding: 5rem 6%;
+  }
+
+  .header {
+    width: 94%;
+    top: 1rem;
+    padding: 0.7rem 1rem;
+  }
+
+  .nav {
+    gap: 1.2rem;
+  }
+
+  .nav a {
+    font-size: 0.8rem;
+  }
+
+  .logo {
+    width: 40px;
+  }
+
+  .hero {
+    min-height: auto;
+    padding-top: 11rem;
+    padding-bottom: 5rem;
+    text-align: center;
+  }
+
+  .hero-description {
+    font-size: 1rem;
+  }
+
+  .hero-visual {
+    max-width: 500px;
+    width: 100%;
+    margin: 0 auto;
+  }
+
+  .hero-socials {
+    justify-content: center;
+  }
+
+  .about-content {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+
+  .about-image {
+    max-width: 450px;
+    margin: 0 auto;
+  }
+
+  .capabilities-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .projects-grid {
+    gap: 3rem 1.2rem;
+  }
+
+  .contact-card {
+    padding: 3.5rem 2rem;
+  }
+}
+
+@media (max-width: 540px) {
+  :root {
+    --section-padding: 4.5rem 6%;
+  }
+
+  .header {
+    padding: 0.65rem 0.9rem;
+  }
+
+  .nav {
+    gap: 0.9rem;
+  }
+
+  .nav a {
+    font-size: 0.72rem;
+  }
+
+  .logo {
+    width: 34px;
+  }
+
+  .theme-toggle svg {
+    width: 18px;
+    height: 18px;
+  }
+
+  .hero {
+    padding-top: 10rem;
+  }
+
+  .hero h1 {
+    font-size: clamp(3rem, 13vw, 4.5rem);
+  }
+
+  .hero-description {
+    font-size: 0.95rem;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+  }
+
+  .hero-socials {
+    gap: 1.2rem;
+  }
+
+  .section-heading h2 {
+    font-size: 2.4rem;
+  }
+
+  .capabilities-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .capability-card {
+    min-height: auto;
+  }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .project-featured {
+    grid-column: span 1;
+  }
+
+  .project-info h3 {
+    font-size: 1.4rem;
+  }
+
+  .project-info p {
+    font-size: 0.85rem;
+  }
+
+  .project-link {
+    width: 36px;
+    height: 36px;
+  }
+
+  .contact-card {
+    padding: 3rem 1.3rem;
+  }
+
+  .contact-card h2 {
+    font-size: 2.5rem;
+  }
+
+  .contact-socials {
+    gap: 1.2rem;
+  }
+
+  .footer {
+    justify-content: center;
+    text-align: center;
+    flex-direction: column;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
